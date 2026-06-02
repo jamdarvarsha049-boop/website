@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Keto Navbar</title>
+  <link rel="stylesheet" type="text/css" href="href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+<script src="https://kit.fontawesome.com/80ca48e283.js" crossorigin="anonymous"></script>
+
+<style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f2f2f2;
+    }
+
+    .navbar{
+      width:100%;
+      background:white;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:25px 80px;
+    }
+   img{
+      font-size: 10000px;
+    }
+
+  /*  .logo{
+      display:flex;
+      align-items:center;
+    }
+
+    .logo h1{
+      font-size:60px;
+      color:#111;
+      font-weight:bold;
+    }
+
+    .logo span{
+      color:red;
+    }*/
+
+    .menu{
+      display:flex;
+      gap:55px;
+    }
+
+    .menu a{
+      text-decoration:none;
+      color:black;
+      font-size:15px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .menu a:hover,
+    .menu .active{
+      color:red;
+    }
+    *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.hero{
+  width:100%;
+  height:100vh;
+  background:url("https://images.unsplash.com/photo-1566073771259-6a8506099945")
+  no-repeat center center/cover;
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+.overlay{
+  width:500px;
+  height:auto;
+  background:rgba(0,0,0,0.75);
+  padding:40px;
+  margin-left:60px;
+  border-left:6px solid red;
+}
+
+.overlay h1{
+  color:white;
+  font-size:45px;
+  margin-bottom:25px;
+}
+
+.form-group{
+  margin-bottom:20px;
+}
+
+.form-group input{
+  width:100%;
+  padding:15px;
+  font-size:20px;
+}
+
+.btn{
+  margin-top:20px;
+  width:200px;
+  padding:14px;
+  background:red;
+  border:none;
+  border-radius:40px;
+  color:white;
+  font-size:25px;
+  cursor:pointer;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+/*body{
+  background:#f2f2f2;
+}*/
+
+.about{
+  width:100%;
+  padding:100px 90px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:60px;
+}
+
+.about-text{
+  width:45%;
+}
+
+.about-text h1{
+  font-size:70px;
+  font-weight:bold;
+  color:#111;
+  margin-bottom:40px;
+
+}
+
+.about-text h1::before{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  position:absolute;
+  left:0;
+  top:-15px;
+  transform:rotate(-35deg);
+}
+
+.about-text h1::after{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  position:absolute;
+  left:290px;
+  bottom:15px;
+  transform:rotate(-35deg);
+}
+
+.about-text p{
+  font-size:24px;
+  color:#555;
+  line-height:1.8;
+  margin-bottom:50px;
+}
+
+.about-text button{
+  padding:20px 45px;
+  background:#111;
+  color:white;
+  border:none;
+  border-radius:50px;
+  font-size:28px;
+  cursor:pointer;
+}
+
+.about-image{
+  width:55%;
+}
+
+.about-image img{
+  width:100%;
+  height:auto;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+.gallery-title h1 {
+  text-align: center;
+  font-size: 70px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.gallery-title::before {
+  content: "/";
+  color: #e53935; /* Red Color */
+  margin-right: 5px;
+}
+
+.gallery-title::after {
+  content: "/";
+  color: #e53935; /* Red Color */
+  margin-left: 5px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px; 
+}
+.gallery-item {
+  overflow: hidden;
+  border-radius: 4px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+.gallery-item img {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover; 
+  transition: transform 0.3s ease; 
+}
+.gallery-item img:hover {
+  transform: scale(1.05); 
+}
+ *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+/*body{
+  background:#f2f2f2;
+}*/
+
+.room{
+  width:100%;
+  padding:80px 70px;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.title h1{
+  font-size:70px;
+  color:#111;
+  position:relative;
+  display:inline-block;
+}
+
+.title h1::before{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  left:-20px;
+  top:-10px;
+   transform:rotate(-35deg);
+
+}
+
+.title h1::after{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  /*position:absolute;*/
+  right:-30px;
+  bottom:15px;
+  transform:rotate(-35deg);
+}
+
+.title p{
+  margin-top:25px;
+  font-size:24px;
+  color:#222;
+}
+
+.room-container{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+}
+
+.card{
+  background:white;
+  width:32%;
+}
+
+.card img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:35px 25px;
+  text-align:center;
+}
+
+.card-content h2{
+  font-size:32px;
+  margin-bottom:20px;
+  color:#111;
+}
+
+.card-content p{
+  font-size:22px;
+  color:#555;
+  line-height:1.7;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.blog{
+  width:100%;
+  min-height:100vh;
+  padding:60px 70px;
+  background:
+  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+  background-size:cover;
+  background-position:center;
+}
+
+.blog-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.blog-title h1{
+  color:white;
+  font-size:70px;
+
+  display:inline-block;
+}
+
+.blog-title h1::before{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  position:absolute;
+  left:-20px;
+  top:-10px;
+  transform:rotate(-35deg);
+}
+
+.blog-title h1::after{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  position:absolute;
+  right:-30px;
+  bottom:15px;
+  transform:rotate(-35deg);
+}
+
+.blog-title p{
+  margin-top:20px;
+  color:white;
+  font-size:22px;
+}
+
+.blog-container{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+}
+
+.blog-card{
+  width:32%;
+  background:white;
+}
+
+.blog-card img{
+  width:100%;
+  height:310px;
+  object-fit:cover;
+}
+
+.blog-content{
+  padding:30px;
+}
+
+.blog-content h2{
+  font-size:32px;
+  margin-bottom:10px;
+  color:#111;
+}
+
+.blog-content h4{
+  color:red;
+  font-size:22px;
+  margin-bottom:25px;
+}
+
+.blog-content p{
+  color:#555;
+  font-size:20px;
+  line-height:1.7;
+}
+  *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+/*body{
+  background:#f2f2f2;
+}*/
+
+.contact{
+  width:100%;
+  padding:50px 70px;
+}
+
+.contact-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.contact-title h1{
+  font-size:70px;
+  color:#111;
+  
+  display:inline-block;
+}
+
+.contact-title h1::before{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+  position:absolute;
+  left:-20px;
+  top:-10px;
+  transform:rotate(-35deg);
+}
+
+.contact-title h1::after{
+  content:"";
+  width:30px;
+  height:6px;
+  background:red;
+
+  right:-35px;
+  bottom:15px;
+  transform:rotate(-35deg);
+}
+
+.contact-container{
+  display:flex;
+  justify-content:space-between;
+  gap:40px;
+}
+
+.contact-form{
+  width:48%;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:28px 20px;
+  margin-bottom:25px;
+  border:1px solid #f5dede;
+  outline:none;
+  font-size:22px;
+  background:white;
+}
+
+.contact-form textarea{
+  height:220px;
+  resize:none;
+}
+
+.contact-form button{
+  padding:18px 70px;
+  background:black;
+  color:white;
+  border:none;
+  border-radius:50px;
+  font-size:30px;
+  cursor:pointer;
+}
+
+.map{
+  width:48%;
+}
+
+.map iframe{
+  width:100%;
+  height:565px;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.footer{
+  background:#020b24;
+  color:white;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+  padding:80px 90px;
+ border-bottom:4px solid red;
+}
+
+.footer-box{
+  width:30%;
+}
+
+.footer-box h2{
+  font-size:55px;
+  margin-bottom:40px;
+  position:relative;
+  display:inline-block;
+}
+
+.footer-box h2::after{
+  content:"";
+  width:100%;
+  height:4px;
+  background:red;
+  
+  left:0;
+  bottom:-10px;
+}
+
+.footer-box p{
+  font-size:32px;
+  margin-bottom:40px;
+}
+
+.footer-box p i{
+  margin-right:20px;
+}
+
+.footer-box ul{
+  list-style:none;
+}
+
+.footer-box ul li{
+  font-size:32px;
+  margin-bottom:20px;
+  cursor:pointer;
+}
+
+.footer-box ul .active{
+  
+}
+
+.footer-box input{
+  width:100%;
+  padding:25px;
+  font-size:28px;
+  border:none;
+  margin-bottom:30px;
+}
+
+.footer-box button{
+  padding:20px 45px;
+  font-size:28px;
+  border:none;
+  background:white;
+  color:red;
+  cursor:pointer;
+}
+
+.social-icons{
+  margin-top:40px;
+}
+
+.social-icons i{
+  font-size:45px;
+  margin-right:25px;
+  cursor:pointer;
+}
+
+.footer-bottom{
+  text-align:center;
+  padding:40px 20px;
+  background:#f2f2f2;
+  color:black;
+}
+
+.footer-bottom p{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.footer-bottom .theme{
+  margin-top:20px;
+}
+
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    padding:20px;
+  }
+
+  .menu{
+    flex-direction:column;
+    gap:15px;
+    margin-top:20px;
+    text-align:center;
+  }
+
+  /* Hero Section */
+
+  .hero{
+    height:auto;
+    padding:50px 20px;
+  }
+
+  .overlay{
+    width:100%;
+    margin-left:0;
+    padding:20px;
+  }
+
+  .overlay h1{
+    font-size:28px;
+  }
+
+  .form-group input{
+    font-size:16px;
+    padding:12px;
+  }
+
+  .btn{
+    width:100%;
+    font-size:20px;
+  }
+
+  /* About Section */
+
+  .about{
+    flex-direction:column;
+    padding:50px 20px;
+  }
+
+  .about-text,
+  .about-image{
+    width:100%;
+  }
+
+  .about-text h1{
+    font-size:40px;
+  }
+
+  .about-text p{
+    font-size:18px;
+  }
+
+  /* Room Section */
+
+  .room{
+    padding:50px 20px;
+  }
+
+  .room-container{
+    flex-direction:column;
+  }
+
+  .card{
+    width:100%;
+  }
+
+  .title h1{
+    font-size:40px;
+  }
+
+  .title p{
+    font-size:18px;
+  }
+
+  /* Gallery */
+
+  .gallery-title h1{
+    font-size:40px;
+  }
+
+  .gallery-grid{
+    grid-template-columns:1fr;
+  }
+
+  /* Blog Section */
+
+  .blog{
+    padding:50px 20px;
+  }
+
+  .blog-title h1{
+    font-size:40px;
+  }
+
+  .blog-container{
+    flex-direction:column;
+  }
+
+  .blog-card{
+    width:100%;
+  }
+
+  /* Contact */
+
+  .contact{
+    padding:50px 20px;
+  }
+
+  .contact-title h1{
+    font-size:40px;
+  }
+
+  .contact-container{
+    flex-direction:column;
+  }
+
+  .contact-form,
+  .map{
+    width:100%;
+  }
+
+  .map iframe{
+    height:350px;
+  }
+
+  /* Footer */
+
+  .footer-container{
+    flex-direction:column;
+    padding:40px 20px;
+    gap:40px;
+  }
+
+  .footer-box{
+    width:100%;
+  }
+
+  .footer-box h2{
+    font-size:32px;
+  }
+
+  .footer-box p,
+  .footer-box ul li{
+    font-size:18px;
+  }
+
+  .footer-box input{
+    font-size:18px;
+    padding:15px;
+  }
+
+  .footer-box button{
+    font-size:18px;
+    padding:15px 25px;
+  }
+
+  .social-icons i{
+    font-size:25px;
+  }
+
+  .footer-bottom p{
+    font-size:16px;
+  }
+}
+</style> 
+
+</head>
+<body>
+   <div class="navbar">
+    <img src="https://themewagon.github.io/keto/images/logo.png">
+    <!-- <div class="logo">
+    <h1><span>K</span>ETO</h1>
+    </div> -->
+
+    <div class="menu">
+      <a href="home.html" class="active">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="our.html">OUR ROOM</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="blog.html">BLOG</a>
+      <a href="contact.html">CONTACT US</a>
+      </div>
+  </div>
+
+   <section class="hero">
+     <div class="overlay">
+      <h1>BOOK A ROOM ONLINE</h1>
+      <div class="form-group">
+        <label>Arrival</label>
+        <input type="date">
+      </div>
+
+      <div class="form-group">
+        <label>Departure</label>
+        <input type="date">
+      </div>
+
+      <button class="btn">Book Now</button>
+
+    </div>
+
+    <div class="dots">
+      <div class="dot"></div>
+      <div class="dot active"></div>
+      <div class="dot"></div>
+    </div>
+  </section>
+  <section class="about">
+
+    <!-- Left Content -->
+    <div class="about-text">
+
+      <h1>ABOUT US</h1>
+
+      <p>
+        The passage experienced a surge in popularity during the 1960s
+        when Letraset used it on their dry-transfer sheets, and again
+        during the 90s as desktop publishers bundled the text with their
+        software. Today it's seen all around the web; on templates,
+        websites, and stock designs. Use our generator to get your own,
+        or read on for the authoritative history of lorem ipsum.
+      </p>
+
+      <button>Read More</button>
+
+    </div>
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+      alt="Hotel">
+    </div>
+
+  </section>
+  <div class="gallery-container">
+  <div class="gallery-title">
+    <span><h1>GALLERY</h1></span>
+  </div>
+
+  <div class="gallery-grid">
+<div class="gallery-item"><img src="https://plus.unsplash.com/premium_photo-1661962407725-b56c434a9dc5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2ltcGxlJTIwcm9vbXxlbnwwfHwwfHx8MA%3D%3D" alt="Room 1"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1617527042202-e588d3decc60?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHNpbXBsZSUyMHJvb218ZW58MHx8MHx8fDA%3D" alt="Room 2"></div>
+<div class="gallery-item"><img src="https://images.unsplash.com/photo-1617527042202-e588d3decc60?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHNpbXBsZSUyMHJvb218ZW58MHx8MHx8fDA%3D" alt="Room 3"></div>
+      <div class="gallery-item"><img src="https://media.istockphoto.com/id/1440854098/photo/scandinavian-style-modern-living-room-with-entertainment-center.jpg?s=1024x1024&w=is&k=20&c=x-lVzLaLZWlFFOtQa3bo4rqZ2kghLKQ95hlVwdCrlNQ=" alt="Room 4"></div>
+<div class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFBtr9l8p_Rnd7zuWgA9nGkCg6t-B5n5G0Tg&s" alt="Room 5"></div>
+        <div class="gallery-item"><img src="https://www.beautifulhomes.asianpaints.com/content/dam/asianpaintsbeautifulhomes/gallery/bedroom/modern-bedroom-with-wooden-bed-and-sidetables/modern-bedroom-with-wooden-bed-and-yellow-wall-paint.jpg.transform/bh-gallery-listing/image.webp" alt="Room 6"></div>
+<div class="gallery-item"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoPtexQ1c-YQUBPOHLwZ93rfhJiPgqFPy-YA&s" alt="Room 7"></div>
+        <div class="gallery-item"><img src="https://media.istockphoto.com/id/1440854098/photo/scandinavian-style-modern-living-room-with-entertainment-center.jpg?s=1024x1024&w=is&k=20&c=x-lVzLaLZWlFFOtQa3bo4rqZ2kghLKQ95hlVwdCrlNQ=" alt="Room 8"></div>
+  </div>
+</div>
+
+
+  <section class="room">
+
+    <div class="title">
+      <h1>OUR ROOM</h1>
+      <p>Lorem Ipsum available, but the majority have suffered</p>
+    </div>
+
+    <div class="room-container">
+
+      
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Room">
+
+        <div class="card-content">
+          <h2>Bed Room</h2>
+          <p>
+            If you are going to use a passage of Lorem Ipsum,
+            you need to be sure there
+          </p>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a" alt="Room">
+
+        <div class="card-content">
+          <h2>Bed Room</h2>
+          <p>
+            If you are going to use a passage of Lorem Ipsum,
+            you need to be sure there
+          </p>
+        </div>
+      </div>
+
+      
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" alt="Room">
+
+        <div class="card-content">
+          <h2>Bed Room</h2>
+          <p>
+            If you are going to use a passage of Lorem Ipsum,
+            you need to be sure there
+          </p>
+        </div>
+      </div>
+
+    </div>
+</section>
+    <section class="blog">
+
+
+    <div class="blog-title">
+      <h1>BLOG</h1>
+      <p>Lorem Ipsum available, but the majority have suffered</p>
+    </div>
+
+    
+    <div class="blog-container">
+
+      <!-- Card 1 -->
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Room">
+
+        <div class="blog-content">
+          <h2>Bed Room</h2>
+          <h4>The standard chunk</h4>
+
+          <p>
+            If you are going to use a passage of Lorem Ipsum,
+            you need to be sure there isn't anything embarrassing
+            hidden in the middle of text. All the Lorem Ipsum
+            generatorsIf you are
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Room">
+
+        <div class="blog-content">
+          <h2>Bed Room</h2>
+          <h4>The standard chunk</h4>
+
+          <p>
+            If you are going to use a passage of Lorem Ipsum,
+            you need to be sure there isn't anything embarrassing
+            hidden in the middle of text. All the Lorem Ipsum
+            generatorsIf you are
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" alt="Room">
+
+        <div class="blog-content">
+          <h2>Bed Room</h2>
+          <h4>The standard chunk</h4>
+
+          <p>
+            If you are going to use a passage of Lorem Ipsum,
+            you need to be sure there isn't anything embarrassing
+            hidden in the middle of text. All the Lorem Ipsum
+            generatorsIf you are
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <section class="contact">
+
+    
+    <div class="contact-title">
+      <h1>CONTACT US</h1>
+    </div>
+
+    <div class="contact-container">
+
+      
+      <div class="contact-form">
+
+        <input type="text" placeholder="Name">
+
+        <input type="email" placeholder="Email">
+
+        <input type="text" placeholder="Phone Number">
+
+        <textarea placeholder="Message"></textarea>
+
+        <button>SEND</button>
+
+      </div>
+
+      <!-- Map -->
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.999243396509!2d2.292292615674!3d48.858373079287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fc7e1d0b1b5%3A0x408ab2ae4bbf3f0!2sEiffel%20Tower!5e0!3m2!1sen!2sin!4v1679999999999"
+          width="100%"
+          height="565"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+
+  </section>
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <!-- Contact -->
+      <div class="footer-box">
+
+        <h2>Contact US</h2>
+
+        <p><i class="fa-solid fa-location-dot"></i> Address</p>
+
+        <p><i class="fa-solid fa-mobile-screen"></i> +01 1234569540</p>
+
+        <p><i class="fa-regular fa-envelope"></i> demo@gmail.com</p>
+
+      </div>
+
+      <!-- Menu -->
+      <div class="footer-box">
+
+        <h2>Menu Link</h2>
+
+        <ul>
+          <li class="active">Home</li>
+          <li>about</li>
+          <li>Our Room</li>
+          <li>Gallery</li>
+          <li>Blog</li>
+          <li>Contact Us</li>
+        </ul>
+
+      </div>
+
+     
+      <div class="footer-box">
+
+        <h2>News letter</h2>
+
+        <input type="email" placeholder="Enter your email">
+
+        <button>SUBSCRIBE</button>
+
+        <div class="social-icons">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin-in"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+
+      </div>
+
+    </div>
+
+   
+
+  </footer>
+
+
+
+
+
+</body>
+</html>
